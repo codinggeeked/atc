@@ -1735,6 +1735,10 @@ section,
   color: #fff;
 }
 
+.quote-cta .solutions-kicker {
+  color: #f0a3b4;
+}
+
 .quote-cta-content {
   display: flex;
   align-items: center;
